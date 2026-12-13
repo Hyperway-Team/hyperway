@@ -1,0 +1,32 @@
+OpenCV Video I/O plugin for FFmpeg (Windows x64)
+
+The bundled opencv_videoio_ffmpeg500_64.dll is OpenCV's unmodified prebuilt
+plugin, dynamically loaded by OpenCV and licensed under LGPL 2.1 or later.
+The installed DLL is replaceable in Gesture/_internal/cv2. See the OpenCV
+wheel's LICENSE-3RD-PARTY.txt in Gesture/_internal/cv2 and the license files
+in the source archives.
+
+SHA-256 7aabff029d1fa47cf56ede4dbbe05dc62da3208f07cd16471d4c966a33f9aa31
+OpenCV 5.0.0 binary pin
+https://github.com/opencv/opencv/blob/5.0.0/3rdparty/ffmpeg/ffmpeg.cmake
+
+The sources folder contains the corresponding upstream archives, including
+FFmpeg n7.1, build scripts and OpenCV wrapper sources. The scripts pin the
+dependent upstream code and toolchain for the build. Cisco OpenH264 is an
+external, dynamically loaded codec; the plugin's recipe points to the
+v2.5.0 checkout for headers (codec/api/wels).
+https://github.com/opencv/opencv_3rdparty/tree/664c0098dcb47b361f20c1d6a518653c23f5f2b5/sources
+https://github.com/cisco/openh264/tree/v2.5.0
+
+
+PortAudio
+
+This Windows x64 bundle includes the default non-ASIO PortAudio library
+from the sounddevice wheel. The license is Gesture/ThirdParty/PortAudio-LICENSE.txt.
+https://github.com/PortAudio/portaudio/tree/v19.7.0
+
+Certifi
+
+The unmodified Certifi 2026.10.23 source distribution is available from PyPI.
+The MPL and Certifi notices are in Gesture/ThirdParty/certifi.
+https://pypi.org/project/certifi/2026.10.23/#files

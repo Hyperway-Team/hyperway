@@ -1,0 +1,5 @@
+unity/Library/**
+unity/Temp/**
+unity/Packages/**
+build/**
+dist/**

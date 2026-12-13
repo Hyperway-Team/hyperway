@@ -1,0 +1,8 @@
+# Runtime correctness rules used by scripts/analyze_csharp.py; formatting is CSharpier's job.
+is_global = true
+global_level = 100
+dotnet_diagnostic.CA2000.severity = error
+dotnet_diagnostic.CA2012.severity = error
+dotnet_diagnostic.CA2200.severity = error
+dotnet_diagnostic.CA2208.severity = error
+dotnet_diagnostic.CA2213.severity = error

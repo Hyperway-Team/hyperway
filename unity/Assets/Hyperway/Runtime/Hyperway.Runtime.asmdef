@@ -1,0 +1,5 @@
+{
+  "name": "Hyperway.Runtime",
+  "rootNamespace": "Hyperway",
+  "references": ["UnityEngine.UI"]
+}

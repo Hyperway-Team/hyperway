@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>Hyperway bound-journal</title>
+<polygon points="31.00,42.00 45.00,26.00 191.00,22.00 215.00,29.00 230.00,47.00 231.00,214.00 217.00,234.00 54.00,244.00 31.00,238.00 25.00,225.00" fill="#392C20"/>
+<polygon points="28.00,37.00 42.00,21.00 188.00,17.00 212.00,24.00 227.00,42.00 228.00,209.00 214.00,229.00 51.00,239.00 28.00,233.00 22.00,220.00" fill="#BD965D"/>
+<polygon id="cover-paper" points="29.00,36.00 43.00,20.00 186.00,16.00 211.00,22.00 223.00,37.00 223.00,204.00 209.00,219.00 47.00,230.00 26.00,223.00 23.00,213.00" fill="#211C17"/>
+<polyline points="29.00,36.00 43.00,20.00 186.00,16.00 211.00,22.00 223.00,37.00 223.00,204.00 209.00,219.00 47.00,230.00 26.00,223.00 23.00,213.00 29.00,36.00" fill="none" stroke="#BD965D" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="43.00,26.00 39.00,42.00 40.00,201.00 44.00,221.00" fill="none" stroke="#80613B" stroke-width="1.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="51.00,222.00 205.00,212.00 216.00,203.00" fill="none" stroke="#80613B" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.00,65.00 35.00,63.00" fill="none" stroke="#0D100F" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="22.00,63.00 34.00,61.00" fill="none" stroke="#BD965D" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.00,107.00 35.00,105.00" fill="none" stroke="#0D100F" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="22.00,105.00 34.00,103.00" fill="none" stroke="#BD965D" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.00,150.00 35.00,148.00" fill="none" stroke="#0D100F" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="22.00,148.00 34.00,146.00" fill="none" stroke="#BD965D" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.00,192.00 35.00,190.00" fill="none" stroke="#0D100F" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="22.00,190.00 34.00,188.00" fill="none" stroke="#BD965D" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon id="seal-footprint" points="210.00,71.00 210.00,159.00 148.00,203.00 58.00,171.00 58.00,83.00 120.00,39.00" fill="#24231F"/>
+<polyline points="120.00,127.00 210.00,159.00" fill="none" stroke="#55493B" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="120.00,127.00 120.00,39.00" fill="none" stroke="#55493B" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="120.00,127.00 58.00,171.00" fill="none" stroke="#55493B" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.28,123.88 170.48,139.24" fill="none" stroke="#80613B" stroke-width="1.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.28,123.88 127.28,81.64" fill="none" stroke="#80613B" stroke-width="1.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.28,123.88 97.52,145.00" fill="none" stroke="#80613B" stroke-width="1.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="120.00,127.00 127.28,123.88" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58.00,171.00 97.52,145.00" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="120.00,39.00 127.28,81.64" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="58.00,83.00 97.52,102.76" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.00,159.00 170.48,139.24" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,203.00 140.72,160.36" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.00,71.00 170.48,97.00" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,115.00 140.72,118.12" fill="none" stroke="#BD965D" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,115.00 58.00,83.00" fill="none" stroke="#94784E" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,115.00 148.00,203.00" fill="none" stroke="#94784E" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="148.00,115.00 210.00,71.00" fill="none" stroke="#94784E" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.00,71.00 210.00,159.00 148.00,203.00 58.00,171.00 58.00,83.00 120.00,39.00 210.00,71.00" fill="none" stroke="#FFD794" stroke-width="3.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="170.48,97.00 170.48,139.24 140.72,160.36 97.52,145.00 97.52,102.76 127.28,81.64" fill="#332C21"/>
+<polyline points="127.28,123.88 170.48,139.24" fill="none" stroke="#55493B" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.28,123.88 127.28,81.64" fill="none" stroke="#55493B" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.28,123.88 97.52,145.00" fill="none" stroke="#55493B" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.72,118.12 97.52,102.76" fill="none" stroke="#FFD794" stroke-width="3.44" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.72,118.12 140.72,160.36" fill="none" stroke="#FFD794" stroke-width="3.44" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140.72,118.12 170.48,97.00" fill="none" stroke="#FFD794" stroke-width="3.44" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="170.48,97.00 170.48,139.24 140.72,160.36 97.52,145.00 97.52,102.76 127.28,81.64 170.48,97.00" fill="none" stroke="#FEECC2" stroke-width="4.30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

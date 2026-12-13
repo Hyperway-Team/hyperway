@@ -1,0 +1,21 @@
+* text=auto eol=lf
+*.pdf -text
+*.blend -text
+*.glb -text
+*.bin -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.wav -text
+*.ogg -text
+*.mp3 -text
+*.task -text
+*.zip -text
+
+# Native editor serialization emits a space after empty YAML fields.
+*.meta whitespace=-blank-at-eol
+unity/**/*.asset whitespace=-blank-at-eol
+unity/**/*.mat whitespace=-blank-at-eol
+unity/**/*.unity whitespace=-blank-at-eol
+unity/**/*.prefab whitespace=-blank-at-eol

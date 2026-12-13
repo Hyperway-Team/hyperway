@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "id": "yongdingmen-south-plaza-guardians",
+      "version": "0.7.4",
+      "archive": "yongdingmen-south-plaza-guardians-0.7.4.zip",
+      "sha256": "17c979e43f4ebc8512b18139ec5e9c19b32df27454c4299730e2d90e6a63eec8",
+      "source": "Hyperway original Yongdingmen modern candidate 065; SHA-256 c1bdab57c1332e1a03702eaf4ebc3eddeea4e404b77fb0d9c4b1a2e134729dee",
+      "license": "Hyperway original sculpture and procedural stone material. Reference photos are excluded.",
+      "files": [
+        {
+          "path": "yongdingmen-modern-guardians.glb",
+          "target": "unity/Assets/External/Interior/yongdingmen-modern-guardians.glb",
+          "size": 13020716,
+          "sha256": "5909b54460242855af06ea2a3523154a370b5796bfc1c0a40d1e7e9dd1481a04",
+          "meta_sha256": "c075186b57878b8e359fac19eb43d7ceee64a3c3167c502fa0e91558ffa2703c"
+        }
+      ]
+    }
+  ]
+}

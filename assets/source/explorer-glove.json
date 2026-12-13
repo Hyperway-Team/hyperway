@@ -1,0 +1,23 @@
+{
+  "id": "explorer.hands",
+  "creator": "Hyperway adaptation of Dan Ulrich, Hand - Realistic",
+  "generator": "../../scripts/build_explorer_glove.py",
+  "export": "../../unity/Assets/Hyperway/Resources/ExplorerGlove.glb",
+  "rebuild": "blender --background --python-exit-code 2 --python scripts/build_explorer_glove.py",
+  "authoringVersion": "Blender 5.2.3 LTS",
+  "units": "m",
+  "exportSha256": "9898b25cf2e37fe218aae923582b2dfcd8bc9c2a6f0763418ff755d272f79aa5",
+  "basemesh": {
+    "asset": "Hand  - Realistic",
+    "author": "Dan Ulrich",
+    "collection": "Blender Studio Human Base Meshes v1.4.1",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourcePage": "https://www.blender.org/download/demo-files/#assets",
+    "upstream": "https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip",
+    "upstreamArchiveSha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+    "includedSource": "blender/realistic-hand-v1.4.1.blend",
+    "includedSourceSha256": "14444aa32af752a61ed0e16ab79cbadbef1b588e19b235141125f8dac288014c",
+    "extraction": "Evaluate the original Hand  - Realistic multires modifier at its authored level one and retain its 3,300 vertices and 3,298 faces. No procedural replacement skin surface."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Hyperway.PlayModeTests",
+  "references": ["Hyperway.Runtime", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"]
+}

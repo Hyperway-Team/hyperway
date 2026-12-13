@@ -1,0 +1,24 @@
+Hyperway | Interior asset credits
+
+Origin room, Yongdingmen, orbital habitat and Tide Court: Hyperway Team.
+Bedroom window dust storm: original project-directed generated image.
+
+marble_cliff_04 | Amal Kumar | CC0 1.0 | https://polyhaven.com/a/marble_cliff_04
+rock_face_03 | Dario Barresi, Rico Cilliers | CC0 1.0 | https://polyhaven.com/a/rock_face_03
+rock_boulder_cracked | Dario Barresi, Dimitrios Savva | CC0 1.0 | https://polyhaven.com/a/rock_boulder_cracked
+approaching_storm | Greg Zaal | CC0 1.0 | https://polyhaven.com/a/approaching_storm
+orbital-clouds | NASA Goddard Space Flight Center, Reto Stöckli, Blue Marble (2002) | NASA media usage guidelines for computer graphical simulations; credit to NASA. | https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+coastal_cliff_02 | Rob Tuytel | CC0 1.0 | https://polyhaven.com/a/coastal_cliff_02
+coast_land_rocks_03 | Rob Tuytel, Rico Cilliers | CC0 1.0 | https://polyhaven.com/a/coast_land_rocks_03
+wood_floor_worn | Dimitrios Savva | CC0 1.0 | https://polyhaven.com/a/wood_floor_worn
+walnut_veneer | Jenelle van Heerden | CC0 1.0 | https://polyhaven.com/a/walnut_veneer
+painted_plaster_wall | Amal Kumar | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall
+Kloppenheim 06 (Pure Sky) | Greg Zaal and Jarod Guest | CC0 1.0
+Poly Haven license: https://polyhaven.com/license
+
+Hyperway original music: Hearth, Passage and Echo. Composition and synthesis source: scripts/render_score.py.
+
+Hand - Realistic | Dan Ulrich, Blender Studio Human Base Meshes v1.4.1 | CC0 1.0 Universal | https://www.blender.org/download/demo-files/#assets
+Source archive: https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Hyperway adaptation: two posed hands, skin appearance and sleeves for the station filter cartridge.

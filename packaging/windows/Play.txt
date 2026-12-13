@@ -1,0 +1,12 @@
+维途 · Hyperway
+
+从卧室出发，按 WASD 走向书架，按 F 打开暗门。穿过门槛后，沿着回廊寻找北京永定门、轨道栖居站和听潮庭。
+
+点击游戏画面后用鼠标环顾，或用方向键转动视角。失重时，空格上升，左 Ctrl 下降，Home 恢复朝向。
+对准交界按 Enter 进入，按 [ 或 ] 预览相邻时刻。按 F1 打开探索手册，查看手势、任务和其他操作说明。
+
+游戏支持离线使用。没有摄像头也可以用键鼠游玩。
+官网 https://hyperway-team.github.io/
+源码 https://github.com/Hyperway-Team/hyperway
+
+Source-License.txt 适用于团队自有源码。游戏美术、音乐、品牌和安装包不随源码授予 MIT 许可。第三方声明见 ThirdParty 和 Gesture/ThirdParty。

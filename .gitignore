@@ -1,0 +1,44 @@
+/tmp/
+/output/
+/docs/
+/assets/source/explorer-glove.blend
+
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+/asset-cache/
+/build/
+/dist/
+*.blend[0-9]
+
+# External payloads are restored from packages; stable Unity metadata stays tracked.
+/content/external/**
+!/content/external/**/
+!/content/external/**/*.meta
+/unity/Assets/External/**
+!/unity/Assets/External/**/
+!/unity/Assets/External/**/*.meta
+
+# Reserved Unity project path. Keep Assets, Packages, ProjectSettings and .meta.
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Oo]bj/
+/unity/[Ll]ogs/
+/unity/[Uu]ser[Ss]ettings/
+/unity/[Mm]emoryCaptures/
+/unity/.vs/
+/unity/.idea/
+/unity/*.csproj
+/unity/*.sln
+/unity/*.slnx
+
+# Machine-local settings and secrets.
+.env
+.env.*
+!.env.example
+*.user
+*.suo

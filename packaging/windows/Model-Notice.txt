@@ -1,0 +1,16 @@
+MediaPipe Gesture Recognizer, float16 version 1 (unmodified)
+Copyright The MediaPipe Authors / Google. Apache License, Version 2.0.
+The license and upstream notices are included under Gesture/ThirdParty/mediapipe.
+SHA-256 97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482
+
+Google's vision model inventory identifies this exact URL and SHA-256.
+https://github.com/google/flutter-mediapipe/blob/af530908232a08d6040028681e8ea4993534306b/packages/mediapipe-task-vision/lib/models.dart
+
+Google's model-license inventory covers its task models and lists the exceptions.
+https://github.com/google/flutter-mediapipe/blob/af530908232a08d6040028681e8ea4993534306b/doc/privacy_and_licenses.md#licenses
+
+Model source
+https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+
+FlatBuffers 25.12.19 is distributed under the Apache License, Version 2.0.
+https://github.com/google/flatbuffers/blob/v25.12.19/LICENSE
